@@ -13,7 +13,7 @@ from pypdf import PdfReader
 # Page settings
 # -----------------------------
 st.set_page_config(
-    page_title="AI Exam Preparation Agent",
+    page_title="AI Study Assistant",
     page_icon="📚",
     layout="wide"
 )
@@ -49,7 +49,7 @@ client = OpenAI(
 # -----------------------------
 # App title
 # -----------------------------
-st.title("📚 AI Exam Preparation Agent")
+st.title("📚 AI Study Assistant")
 
 st.markdown(
     """
